@@ -22,7 +22,8 @@ mongodb_host: mongodb-{{ env }}.mithul.space
 redis_host: redis-{{ env }}.mithul.space
 mysql_host: mysql-{{ env }}.mithul.space
 rabbitmq_host: rabbitmq-{{ env }}.mithul.space
-catalogue_host: catalogue-{{ env }}.mithul.space
+
+catalogue_host: catalogue.backend-alb-{{ env }}.mithul.space
 user_host: user-{{ env }}.mithul.space
 cart_host: cart-{{ env }}.mithul.space
 shipping_host: shipping-{{ env }}.mithul.space
