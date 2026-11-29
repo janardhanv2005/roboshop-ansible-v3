@@ -24,7 +24,7 @@ mysql_host: mysql-{{ env }}.mithul.space
 rabbitmq_host: rabbitmq-{{ env }}.mithul.space
 
 catalogue_host: catalogue.backend-alb-{{ env }}.mithul.space
-user_host: user-{{ env }}.mithul.space
-cart_host: cart-{{ env }}.mithul.space
-shipping_host: shipping-{{ env }}.mithul.space
-payment_host: payment-{{ env }}.mithul.space
+user_host: user.backend-alb-{{ env }}.mithul.space
+cart_host: cart.backend-alb-{{ env }}.mithul.space
+shipping_host: shipping.backend-alb-{{ env }}.mithul.space
+payment_host: payment.backend-alb-{{ env }}.mithul.space
