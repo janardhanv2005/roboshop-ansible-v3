@@ -5,11 +5,11 @@
 
   - name: Install boto3 and botocore via pip
     ansible.builtin.pip:
-    name:
-      - boto3
-      - botocore
-    state: present
-    executable: pip3.9
+      name:
+        - boto3
+        - botocore
+      state: present
+      executable: pip3.9
 
   - name: java setup
     include_role: 
