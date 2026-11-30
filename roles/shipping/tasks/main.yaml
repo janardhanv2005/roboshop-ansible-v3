@@ -3,6 +3,14 @@
       name: common
       tasks_from: app-setup.yaml
 
+  - name: Install boto3 and botocore via pip
+    ansible.builtin.pip:
+      name:
+        - boto3
+        - botocore
+      state: present
+      executable: pip3.9
+
   - name: java setup
     include_role: 
       name: common
@@ -31,14 +39,7 @@
     when: cities_count.rc != 0 or cities_count.stdout | int == 0
     tags:
     - mysql
-    
-  - name: Install boto3 and botocore via pip
-    ansible.builtin.pip:
-      name:
-        - boto3
-        - botocore
-      state: present
-      executable: pip3.9
+  
 
 
   - name: create app user in mysql
