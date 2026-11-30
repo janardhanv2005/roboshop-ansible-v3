@@ -18,6 +18,10 @@
 # shipping_db_user: "{{ vault_shipping_db_user }}"
 # shipping_db_password: "{{ vault_shipping_db_password }}"
 
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
 
 mongodb_host: mongodb-{{ env }}.mithul.space
 redis_host: redis-{{ env }}.mithul.space
