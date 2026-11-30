@@ -32,6 +32,14 @@
     tags:
     - mysql
     
+  - name: Install boto3 and botocore via pip
+    ansible.builtin.pip:
+      name:
+        - boto3
+        - botocore
+      state: present
+      executable: pip3.9
+
 
   - name: create app user in mysql
     shell: mysql -h "{{ mysql_host }}" -u root -p{{ mysql_root_password }} < /app/db/app-user.sql
